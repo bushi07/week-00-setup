@@ -1,2 +1,2 @@
-nnumpy 
+pip install numpy 
 ipython
